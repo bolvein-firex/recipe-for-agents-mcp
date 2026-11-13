@@ -1,0 +1,21 @@
+{
+  "name": "Recipe for Agents",
+  "description": "Ask which Apify Actor, n8n recipe or agent skill fits a web-data job, and get the MCP config that installs it. Remote, read-only, no key.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Recipe for Agents",
+    "url": "https://recipeforagents.com"
+  },
+  "homepage": "https://recipeforagents.com/connect/",
+  "repository": "https://github.com/bolvein-firex/recipe-for-agents-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "web-data",
+    "n8n",
+    "apify",
+    "agents",
+    "scraping"
+  ],
+  "logo": "https://recipeforagents.com/icon-192.png"
+}
