@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.recipeforagents/recipe-for-agents",
+  "title": "Recipe for Agents",
+  "description": "Find the Apify Actor, n8n recipe or agent skill for a web-data job, with ready MCP configs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://recipeforagents.com/connect/",
+  "repository": {
+    "url": "https://github.com/bolvein-firex/recipe-for-agents-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://recipeforagents.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://recipeforagents.com/mcp-server"
+    }
+  ]
+}
