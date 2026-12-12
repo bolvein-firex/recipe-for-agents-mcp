@@ -1,4 +1,6 @@
 # Recipe for Agents MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bolvein-firex-recipe-for-agents-mcp-2abf626b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bolvein-firex-recipe-for-agents-mcp-2abf626b)
+
 
 Your agent can ask which Apify Actor gets the web data it needs, what input that Actor wants, and which n8n workflow
 moves the results into Google Sheets, Slack, Notion or HubSpot. The answers come from
